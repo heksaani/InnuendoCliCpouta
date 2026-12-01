@@ -1,0 +1,16 @@
+env.sh
+.rclone.conf
+.pgpass
+
+*.dump
+*.tmp
+*.tmp.*
+report-tmp*
+
+
+__pycache__/
+*.pyc
+
+*.swp
+*~
+EOF
